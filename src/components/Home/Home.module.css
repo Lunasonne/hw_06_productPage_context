@@ -1,0 +1,39 @@
+  .home {
+    background-image: url("/backgroundHome.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    padding-top: 130px;
+    justify-content: flex-end;
+    /* контент справа */
+    align-items: flex-start;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    color: rgb(187, 55, 55);
+    text-shadow: 1px 1px 4px rgba(65, 25, 25, 0.7);
+  }
+
+  .textBox {
+    width: 40%;
+    /* правая половина экрана */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 50px;
+  }
+
+  .textBox h1 {
+    font-size: 3rem;
+    margin-top: 0;
+    margin-bottom: 30px;
+  }
+
+  .textBox p {
+    font-size: 1.4rem;
+    line-height: 1.6;
+    max-width: 500px;
+  }
